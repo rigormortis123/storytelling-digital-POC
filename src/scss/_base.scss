@@ -14,16 +14,14 @@ video {
 }
 
 body {
-  height: 500vh;
   background: black;
 }
 
-.container-2 {
-  position: relative;
-  background: white;
-  height: 220vh;
-  width: 100vw;
+.wrapper {
+  width: 100%;
   border: 1px solid blue;
+  overflow-x: clip;
+  position: relative;
 }
 
 .box {
@@ -31,22 +29,29 @@ body {
 }
 
 .box.wide {
-  height: 100vh;
-  width: 100vw;
+  height: 100%;
+  width: 100%;
 }
 
 .box.small {
+  opacity: 0;
   height: 300px;
   width: 300px;
 }
 
+.container-2 {
+  height: 1600px;
+}
+
 .scroll-fg {
+  background: white;
   top: 0;
   margin: 20px;
   border: 2px solid red;
 }
 
 .scroll-mg {
+  background: white;
   top: 0;
   margin: 10px;
   border: 2px solid green;
@@ -54,14 +59,14 @@ body {
 
 .scroll-bg {
   top: 10%;
+  z-index: 1;
   position: relative;
-  width: 100vw;
+  width: 100%;
   font-size: 100;
   text-align: center;
 }
 
 .appear-first {
-  opacity: 0;
   top: 20%;
   right: 30;
   border: 2px solid red;
@@ -69,21 +74,62 @@ body {
 
 .appear-second {
   top: 20%;
-  opacity: 0;
   border: 2px solid green;
 }
 
 .container-3 {
-  margin-top: -170%;
-  position: relative;
-  height: 150vh;
-  width: 100vw;
-  border: 1px solid blue;
+  margin-top: -1200px;
+  height: 2000px;
   background: black;
+
+  .appear {
+    top: 20%;
+    opacity: 0;
+    transform: translateY(200px);
+    border: 2px solid green;
+  }
 }
 
-.appear {
-  top: 20%;
-  opacity: 0;
-  border: 2px solid green;
+.container-4 {
+  margin-top: -1700px;
+  height: 3000px;
+
+  .first-set {
+    left: 0;
+    position: absolute;
+    top: 20%;
+    width: 100vw;
+
+    .appear-first-left {
+      left: 20%;
+      transform: translateY(200px);
+      border: 2px solid green;
+    }
+
+    .appear-first-right {
+      right: 20%;
+      transform: translateY(200px);
+      border: 2px solid red;
+    }
+  }
+
+  .second-set {
+    position: absolute;
+    top: 20%;
+    left: 0;
+    width: 100%;
+
+    .appear-second-l {
+      transform: translateY(200px);
+      border: 2px solid yellow;
+      background: black;
+    }
+
+    .appear-second-right {
+      right: 10%;
+      transform: translateY(200px);
+      border: 2px solid pink;
+      background: black;
+    }
+  }
 }

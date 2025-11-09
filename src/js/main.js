@@ -80,8 +80,9 @@ var flotte = gsap.timeline({
 flotte.to(
   ".appear",
   {
+    y: -0,
     opacity: 1,
-    duration: 0.1,
+    duration: 0.05,
   },
   0
 );
@@ -89,8 +90,54 @@ flotte.to(
 flotte.to(
   ".appear",
   {
+    y: -200,
     opacity: 0,
     duration: 0.05,
   },
-  0.2
+  0.15
+);
+
+var multiple = gsap.timeline({
+  scrollTrigger: {
+    trigger: ".container-4",
+    markers: true,
+    pin: true,
+    scrub: 2,
+  },
+});
+
+multiple.to(".appear-first-left", {
+  y: -200,
+  opacity: 1,
+  duration: 0.02,
+});
+
+multiple.to(
+  ".appear-first-right",
+  {
+    y: -200,
+    opacity: 1,
+    duration: 0.02,
+  },
+  0.02
+);
+
+multiple.to(
+  ".appear-second-left",
+  {
+    y: -200,
+    opacity: 1,
+    duration: 0.02,
+  },
+  0.04
+);
+
+multiple.to(
+  ".appear-second-right",
+  {
+    y: -200,
+    opacity: 1,
+    duration: 0.02,
+  },
+  0.06
 );

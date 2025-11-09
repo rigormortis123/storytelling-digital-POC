@@ -14,15 +14,13 @@ img, video {
 
 body {
   background: #000;
-  height: 500vh;
 }
 
-.container-2 {
-  background: #fff;
+.wrapper {
   border: 1px solid #00f;
-  width: 100vw;
-  height: 220vh;
+  width: 100%;
   position: relative;
+  overflow-x: clip;
 }
 
 .box {
@@ -30,61 +28,109 @@ body {
 }
 
 .box.wide {
-  width: 100vw;
-  height: 100vh;
+  width: 100%;
+  height: 100%;
 }
 
 .box.small {
+  opacity: 0;
   width: 300px;
   height: 300px;
 }
 
+.container-2 {
+  height: 1600px;
+}
+
 .scroll-fg {
+  background: #fff;
   border: 2px solid red;
   margin: 20px;
   top: 0;
 }
 
 .scroll-mg {
+  background: #fff;
   border: 2px solid green;
   margin: 10px;
   top: 0;
 }
 
 .scroll-bg {
+  z-index: 1;
   text-align: center;
-  width: 100vw;
+  width: 100%;
   font-size: 100px;
   position: relative;
   top: 10%;
 }
 
 .appear-first {
-  opacity: 0;
   border: 2px solid red;
   top: 20%;
   right: 30px;
 }
 
 .appear-second {
-  opacity: 0;
   border: 2px solid green;
   top: 20%;
 }
 
 .container-3 {
   background: #000;
-  border: 1px solid #00f;
-  width: 100vw;
-  height: 150vh;
-  margin-top: -170%;
-  position: relative;
+  height: 2000px;
+  margin-top: -1200px;
 }
 
-.appear {
+.container-3 .appear {
   opacity: 0;
   border: 2px solid green;
   top: 20%;
+  transform: translateY(200px);
+}
+
+.container-4 {
+  height: 3000px;
+  margin-top: -1700px;
+}
+
+.container-4 .first-set {
+  width: 100vw;
+  position: absolute;
+  top: 20%;
+  left: 0;
+}
+
+.container-4 .first-set .appear-first-left {
+  border: 2px solid green;
+  left: 20%;
+  transform: translateY(200px);
+}
+
+.container-4 .first-set .appear-first-right {
+  border: 2px solid red;
+  right: 20%;
+  transform: translateY(200px);
+}
+
+.container-4 .second-set {
+  width: 100%;
+  position: absolute;
+  top: 20%;
+  left: 0;
+}
+
+.container-4 .second-set .appear-second-l {
+  background: #000;
+  border: 2px solid #ff0;
+  transform: translateY(200px);
+}
+
+.container-4 .second-set .appear-second-right {
+  background: #000;
+  border: 2px solid pink;
+  right: 10%;
+  transform: translateY(200px);
 }
 
 .container, .container-fluid, .container-xxl, .container-xl, .container-lg, .container-md, .container-sm {
